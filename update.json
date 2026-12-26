@@ -1,6 +1,6 @@
 {
-  "version": "1.6.1",
-  "released": "2026-12-25",
+  "version": "1.6.2",
+  "released": "2026-12-27",
   "url": "https://kashifmonetize.gumroad.com/l/AICleaner",
   "licensed_url": "https://kashifmonetize.gumroad.com/l/AICleaner",
   "stores": {
@@ -8,6 +8,6 @@
     "paddle": "",
     "lemonsqueezy": ""
   },
-  "notes": "New optional desktop widget: drive space, health and what can be cleaned, even while the app is closed. Turn it on in Settings. Cleanup results now show what was removed and what space was really freed, and locked files are reported. Cleaning no longer stores files twice. Weekly cleaning and monthly reports now run from the exe. The privacy wipe now runs at Windows sign-in; if you used the old logoff option, turn it on again in Settings. You can also open a cache and delete chosen files.",
+  "notes": "Important fix: cleaning \"Claude Code cache\" now removes only its cache. Earlier versions could also remove Claude Code logins, settings, skills and chats. If that happened in quarantine mode, restore them from the Quarantine tab before they expire.",
   "free_updates_for_licensed": true
 }
