@@ -1,5 +1,5 @@
 {
-  "version": "1.6.2",
+  "version": "1.7.0",
   "released": "2026-12-27",
   "url": "https://kashifmonetize.gumroad.com/l/AICleaner",
   "licensed_url": "https://kashifmonetize.gumroad.com/l/AICleaner",
@@ -8,6 +8,6 @@
     "paddle": "",
     "lemonsqueezy": ""
   },
-  "notes": "Important fix: cleaning \"Claude Code cache\" now removes only its cache. Earlier versions could also remove Claude Code logins, settings, skills and chats. If that happened in quarantine mode, restore them from the Quarantine tab before they expire.",
+  "notes": "New: find API keys saved in your AI chats (Privacy tab) and remove the ones you pick. Important fix: the Cline and Roo Code items now clear only their caches. Earlier versions could also remove their chats and settings. If that happened in quarantine mode, restore them from the Quarantine tab before they expire.",
   "free_updates_for_licensed": true
 }
